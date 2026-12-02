@@ -8,8 +8,8 @@
 ## Identidade
 
 - **Plugin name (slug):** `juris-adv-os`
-- **Marketplace publico:** `https://github.com/sbroggioadv/juris-adv-os-marketplace`
-- **Source privado:** `https://github.com/sbroggioadv/juris-adv-os`
+- **Marketplace publico:** `https://github.com/Ia-Combativa-Market-Place/juris-adv-os-marketplace`
+- **Source privado:** `https://github.com/luissbroggio/juris-adv-os`
 - **Familia:** Adv-OS
 - **Modelo comercial:** ORDER BUMP Kirvano — R$ 29,80
 - **Audience:** advogados que querem buscar + validar jurisprudencia com
